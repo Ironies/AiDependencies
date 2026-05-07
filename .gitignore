@@ -12,6 +12,15 @@ Thumbs.db
 .env.local
 *.local
 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+ENV/
+
 # Run artifacts (should live in a private repo, not the framework)
 redteam/results/
 redteam/findings/
